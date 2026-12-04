@@ -1,8 +1,7 @@
 streamlit
-yfinance
 pandas
 plotly
+openpyxl
 pytz
 requests
-cloudscraper
 vaderSentiment
